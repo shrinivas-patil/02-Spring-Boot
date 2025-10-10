@@ -1,0 +1,14 @@
+package in.ashokit.service;
+
+import in.ashokit.dao.ReportDao;
+
+public class ReportService {
+	
+	private ReportDao reportDao;
+	
+	public void printName(Integer userId) {
+		String nameById = reportDao.getNameById(userId);
+		System.out.println(nameById);
+	}
+
+}
